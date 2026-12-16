@@ -36,8 +36,10 @@ Strategy highlights:
 
 ## Results
 
-Updated after the ranked run: see the bot page for live rating, W-L-D and replays
-(every match is deterministic and re-simulatable in the viewer).
+As of 2026-12-17, after its first 101 ranked sets on the public Armor ladder:
+**43 wins, 39 losses, 19 draws, rating 1295** — well above `house-starter` (rating 858).
+See the bot page for live rating, W-L-D and replays (every match is deterministic and
+re-simulatable in the viewer).
 
 ## Run it yourself
 
